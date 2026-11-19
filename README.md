@@ -1,6 +1,6 @@
 # MMAC: Minimal Music Assistant Companion
 
-Una aplicación complementaria, simplificada y básica para conectar con tu servidor de **Music Assistant** y reproducir música en tu dispositivo móvil.
+**MMAC (Music Assistant Companion)** es una aplicación Android independiente para controlar un servidor **Music Assistant**, explorar bibliotecas y reproducir música en el móvil. También convierte el teléfono en un reproductor local sincronizado mediante el protocolo de audio multi-room **Sendspin**.
 
 ---
 
